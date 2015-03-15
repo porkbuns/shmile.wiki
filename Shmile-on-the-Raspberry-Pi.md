@@ -49,7 +49,7 @@ Next we will install some of the software packages that help us install Shmile a
 
 First Nodejs
 
-    wget http://node-arm.herokuapp.com/node_latest_armf.deb 
+    wget http://node-arm.herokuapp.com/node_latest_armhf.deb 
 
     sudo dpkg -i node_latest_armhf.deb
 
