@@ -65,8 +65,6 @@ Now that Node and NPM are installed we can install some of the dependencies for 
 
     sudo apt-get install gphoto2
 
-    sudo apt-get install subversion
-
     sudo npm install -g gulp
 
     sudo npm install -g coffee-script
@@ -97,7 +95,7 @@ Now move to the folder
 
 And Checkout Shmile
 
-    svn checkout https://github.com/porkbuns/shmile
+    git clone https://github.com/porkbuns/shmile
 
 ### Time to get it up and running
 
