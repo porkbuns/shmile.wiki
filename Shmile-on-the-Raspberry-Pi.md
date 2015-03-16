@@ -79,7 +79,7 @@ Next we will run npm update
 
 And gphoto2 update (using a script written by Gonzalo - https://github.com/gonzalo/)
 
-    curl -L https://raw.githubusercontent.com/gonzalo/gphoto2-updater/master/gphoto2-updater.sh | sh
+    curl -L https://raw.githubusercontent.com/gonzalo/gphoto2-updater/master/gphoto2-updater.sh | sudo sh
 
 This will take a while, so wait until its complete and you will see the current version (2.5.7) at the end.
 
