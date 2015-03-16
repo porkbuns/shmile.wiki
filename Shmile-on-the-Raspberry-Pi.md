@@ -10,7 +10,7 @@ To build your Raspberry Pi / Shmile photobooth there are a few things you will n
 - WiFi adapter (While you can run this photobooth using a wired network, the idea here is too have a simple setup, just the camera, RPi and a tablet/iPad)
 - Digital SLR (The software used in Shmile is intended to work with a Digital SLR, however any camera that allows PC tethered shooting should work, perhaps even the RPi camera)
 - Tablet/iPad (This will be used to display the web-console for patrons to use to take their picture)
-- NOOBS SD/MicroSD Card (I would recommend at least a 32gb card as this allows for larger image sizes from your Digital SLR as well as the photo booth being run for an entire evening with concern of running out of storage space.
+- NOOBS SD/MicroSD Card (I would recommend at least a 32gb card as this allows for larger image sizes from your Digital SLR as well as the photo booth being run for an entire evening without the concern of running out of storage space.
 
 ## Installing Shmile on the Raspberry Pi
 
