@@ -84,16 +84,7 @@ This will take a while, so wait until its complete and you will see the current 
 ### Checking out Shmile to a folder
 
 Now that we have installed all the dependencies we can check-out the Shmile repository to a folder.
-
-First make a folder (I've chosen to make a folder called 'shmile' in the pi users folder).
-
-    mkdir /home/pi/shmile
-    
-Now move to the folder
-
-    cd shmile
-
-And Checkout Shmile
+All we need to do is follow the code below, it will create a folder called shmile-master.
 
     git clone https://github.com/porkbuns/shmile
 
