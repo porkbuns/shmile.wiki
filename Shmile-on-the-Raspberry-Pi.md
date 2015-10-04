@@ -127,7 +127,7 @@ simply download, and substitute it for the file in the 'lib' folder of shmile.
  
 ### Further additions
 
-# Gallery Display
+#### Gallery Display
 
 From a web browser on a separate computer connected to the same network, this could be a Raspberry Pi or laptop etc, you can connect to a Gallery of the images taken. Simply browse to http://ip address of pi:3000/gallery and the slideshow will begin.
 
