@@ -69,7 +69,7 @@ Now that Node and NPM are installed we can install some of the dependencies for 
 
     sudo npm install -g coffee-script
 
-    sudo nom install -g bower
+    sudo npm install -g bower
 
 Next we will run npm update
 
